@@ -13,23 +13,23 @@
   <a href="https://pub.dev/packages/swagger_fixtures">
     <img src="https://img.shields.io/pub/dm/swagger_fixtures?style=flat&color=blue&logo=dart&label=Downloads" alt="Pub Monthly Downloads" />
   </a>
-  <a href="https://github.com/AlexHCJP/swagger_fixtures">
-    <img src="https://img.shields.io/github/stars/AlexHCJP/swagger_fixtures?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
+  <a href="https://github.com/bangertstudio-kz/swagger_fixtures">
+    <img src="https://img.shields.io/github/stars/bangertstudio-kz/swagger_fixtures?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
   </a>
-  <a href="https://github.com/AlexHCJP/swagger_fixtures">
-    <img src="https://img.shields.io/github/forks/AlexHCJP/swagger_fixtures?color=orange&label=Forks&logo=github" alt="Forks on Github" />
+  <a href="https://github.com/bangertstudio-kz/swagger_fixtures">
+    <img src="https://img.shields.io/github/forks/bangertstudio-kz/swagger_fixtures?color=orange&label=Forks&logo=github" alt="Forks on Github" />
   </a>
-  <a href="https://github.com/AlexHCJP/swagger_fixtures/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/AlexHCJP/swagger_fixtures?style=flat&logo=github&colorB=yellow&label=Contributors" alt="Contributors" />
+  <a href="https://github.com/bangertstudio-kz/swagger_fixtures/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/bangertstudio-kz/swagger_fixtures?style=flat&logo=github&colorB=yellow&label=Contributors" alt="Contributors" />
   </a>
-  <a href="https://github.com/AlexHCJP/swagger_fixtures/issues">
-    <img src="https://img.shields.io/github/issues/AlexHCJP/swagger_fixtures?label=Issues&logo=github&color=purple" alt="Issues" />
+  <a href="https://github.com/bangertstudio-kz/swagger_fixtures/issues">
+    <img src="https://img.shields.io/github/issues/bangertstudio-kz/swagger_fixtures?label=Issues&logo=github&color=purple" alt="Issues" />
   </a>
-  <a href="https://github.com/AlexHCJP/swagger_fixtures">
-    <img src="https://img.shields.io/github/languages/code-size/AlexHCJP/swagger_fixtures?logo=github&color=blue&label=Size" alt="Code size" />
+  <a href="https://github.com/bangertstudio-kz/swagger_fixtures">
+    <img src="https://img.shields.io/github/languages/code-size/bangertstudio-kz/swagger_fixtures?logo=github&color=blue&label=Size" alt="Code size" />
   </a>
-  <a href="https://github.com/AlexHCJP/swagger_fixtures/blob/HEAD/LICENSE">
-    <img src="https://img.shields.io/github/license/AlexHCJP/swagger_fixtures?label=License&color=red&logo=Leanpub" alt="License" />
+  <a href="https://github.com/bangertstudio-kz/swagger_fixtures/blob/HEAD/LICENSE">
+    <img src="https://img.shields.io/github/license/bangertstudio-kz/swagger_fixtures?label=License&color=red&logo=Leanpub" alt="License" />
   </a>
 </div>
 

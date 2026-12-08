@@ -1,3 +1,7 @@
+## 0.2.1
+
+- Repository moved to https://github.com/bangertstudio-kz/swagger_fixtures
+
 ## 0.2.0
 
 - specs in YAML as well as JSON: `swagger_url` takes either, the format is detected from the content
